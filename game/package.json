@@ -1,0 +1,1 @@
+{"description":"VOID RESONANCE — an orbit slingshot arcade game for the make.fun best-arcade-game-20261201-2000 bounty. Hold the comet in a planet's resonance ring to charge a meter, cash it out at x2, tune the ring to another planet.","name":"void-resonance","private":true,"scripts":{"sim":"node src/sim.js"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VOID RESONANCE — Make the best arcade game</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #05081f;
+      color: #f4f0e0;
+      font-family: "DejaVu Sans", sans-serif;
+      text-align: center;
+    }
+    canvas {
+      display: block;
+      margin: 24px auto 8px;
+      width: 1280px;
+      height: 720px;
+      max-width: 96vw;
+      max-height: calc(96vw * 720 / 1280);
+      background: #05081f;
+      border: 2px solid #2a3a6e;
+    }
+    p { margin: 6px auto 24px; font-size: 15px; color: #b9c0d8; max-width: 900px; }
+    strong { color: #ffb52e; }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p>Hold the comet inside the amber ring to charge <strong>RESONANCE</strong>.
+  <strong>[R]</strong> cash out x2 for 5 shards.
+  <strong>[T]</strong> tune the ring to another planet for 10 shards.
+  <strong>[B]</strong> burst for 10 shards.
+  <strong>[O]</strong> lock the orbit for 5 shards.
+  Beware THE VOID KING — and the flares.</p>
+  <script type="module">
+    import { start } from './src/main.js';
+    start();
+  </script>
+</body>
+</html>
